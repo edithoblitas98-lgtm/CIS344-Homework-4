@@ -22,4 +22,4 @@ For a test request, I entered **Midtown Hotel**, **Floor 12**, and **Drywall**. 
 
 ## Screenshot
 
-![Jobsite Work Request Tracker](SCREENSHOTS%20/tracker-screenshot.png)
+![Jobsite Work Request Tracker](SCREENSHOTS/tracker-screenshot.png)
